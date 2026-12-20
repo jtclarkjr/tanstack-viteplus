@@ -36,7 +36,7 @@ const RootDocument = ({ children }: { children: React.ReactNode }) => {
             <div className="fixed top-4 right-4 z-50">
               <AuthStatus />
             </div>
-            {children}
+            <div className="route-content">{children}</div>
             <TanStackDevtools
               config={{
                 position: 'bottom-right'

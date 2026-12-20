@@ -14,6 +14,7 @@ export const getRouter = () => {
     },
 
     scrollRestoration: true,
+    defaultViewTransition: true,
     defaultPreload: 'intent',
     defaultPreloadStaleTime: 0,
     defaultNotFoundComponent: () => <p>Page not found</p>
